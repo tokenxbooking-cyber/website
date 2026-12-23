@@ -1,0 +1,6 @@
+{
+  "name": "TokenX",
+  "description": "Skip waiting lines and book live queue tokens for clinics, hospitals, labs, salons, and spas with ₹20 instant UPI payment and live queue tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
